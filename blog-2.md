@@ -9,7 +9,7 @@ The `any` type completely turns off TypeScript's type-checking rules. This means
 The `unknown` type is safer because it represents a value that could be anything, but forces you to check its type before you can use it. This checking process is called type narrowing. 
 
 Here is an example of type narrowing:
-```typescript
+
 function handleData(data: unknown) {
   // We cannot do data.toUpperCase() here, it will cause a TypeScript error.
   
@@ -18,7 +18,7 @@ function handleData(data: unknown) {
     // Now TypeScript knows 'data' is definitely a string
     console.log(data.toUpperCase()); 
   }
-}
+} 
 
 Conclusion
 Using any defeats the purpose of using TypeScript. By using unknown and applying type narrowing, you ensure your application safely handles unpredictable data without sacrificing TypeScript's powerful compile-time checks.

@@ -7,7 +7,7 @@ Generics allow you to create reusable components that work with multiple types w
 Using "any" loses all type safety and compile-time tracking.
 
 **The Problem:**
-```typescript
+
 function getFirstAny(arr: any[]): any { return arr; }
 
 const numAny = getFirstAny([1-3]);
@@ -22,6 +22,7 @@ const str = getFirst(["a", "b"]);
 
 console.log(num.toFixed(2));
 console.log(str.toUpperCase());
+
 Conclusion
 Generics make types flexible instead of abandoning them
 They offer the perfect balance between code reusability and compile-time type safety
