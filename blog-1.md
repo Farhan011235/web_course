@@ -23,6 +23,6 @@ const str = getFirst(["a", "b"]);
 console.log(num.toFixed(2));
 console.log(str.toUpperCase());
 
-Conclusion
+## Conclusion
 Generics make types flexible instead of abandoning them
 They offer the perfect balance between code reusability and compile-time type safety

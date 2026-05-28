@@ -20,5 +20,5 @@ function handleData(data: unknown) {
   }
 } 
 
-Conclusion
+## Conclusion
 Using any defeats the purpose of using TypeScript. By using unknown and applying type narrowing, you ensure your application safely handles unpredictable data without sacrificing TypeScript's powerful compile-time checks.
