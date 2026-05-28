@@ -14,7 +14,7 @@ const numAny = getFirstAny([1-3]);
 const strAny = getFirstAny(["a", "b"]);
 Generics introduce a type placeholder (T) that preserves the exact type automatically
 
-The Solution:
+**The Solution:**
 function getFirst<T>(arr: T[]): T { return arr; }
 
 const num = getFirst([1-3]);
